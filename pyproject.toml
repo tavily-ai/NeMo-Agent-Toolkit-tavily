@@ -10,7 +10,7 @@ packages = ["src/nat"]
 
 [project]
 name = "nemo-agent-toolkit-tavily"
-version = "0.2.0"
+version = "0.2.1"
 requires-python = ">=3.11,<3.14"
 description = "Tavily integration for NVIDIA NeMo Agent Toolkit"
 readme = "README.md"
