@@ -14,7 +14,7 @@ NAT auto-discovers the plugin via `importlib.metadata.entry_points()`. No additi
 
 ## Compatibility
 
-This package supports NVIDIA NeMo Agent Toolkit `>=1.8,<2.0`.
+This package supports NVIDIA NeMo Agent Toolkit `>=1.9.0,<2.0`.
 
 ## Configuration
 
